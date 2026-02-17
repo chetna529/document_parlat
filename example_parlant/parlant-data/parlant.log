@@ -1,0 +1,91 @@
+[2m2026-02-10T11:17:48.913172Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T11:17:48.913172Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T11:17:48.915186Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T11:18:18.901594Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T11:18:18.902592Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T11:18:18.904594Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T11:38:44.535858Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T11:38:44.536893Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T11:38:44.538857Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T11:40:16.849333Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T11:40:16.849333Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T11:40:16.851354Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T11:40:52.306305Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T11:40:52.306305Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T11:40:52.309305Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T11:40:52.317304Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-10T11:41:15.270783Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (3)[0m
+[2m2026-02-10T11:41:15.271753Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2026-02-10T11:41:15.271753Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Waiting for task 'websocket-logger' to finish[0m
+[2m2026-02-10T11:47:11.699254Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T11:47:11.699254Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T11:47:11.702209Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T11:47:11.711210Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-10T11:47:53.929688Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2026-02-10T11:47:53.929688Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2026-02-10T11:47:53.930688Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2026-02-10T11:47:53.930688Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2026-02-10T11:47:53.930688Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2026-02-10T11:47:54.255643Z[0m [[32m[1minfo     [0m] [1m[<main>] Server is ready to accept requests.[0m
+[2m2026-02-10T11:59:37.657573Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (2)[0m
+[2m2026-02-10T11:59:37.658591Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (1)[0m
+[2m2026-02-10T11:59:37.658591Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2026-02-10T12:01:12.725857Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-10T12:01:12.726861Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Documents\example_parlant\parlant-data'[0m
+[2m2026-02-10T12:01:12.731400Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-10T12:01:12.741422Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-10T12:02:11.268730Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2026-02-10T12:02:11.268730Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2026-02-10T12:02:11.269731Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2026-02-10T12:02:11.269731Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2026-02-10T12:02:11.269731Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2026-02-10T12:02:11.560525Z[0m [[32m[1minfo     [0m] [1m[<main>] Server is ready to accept requests.[0m
+[2m2026-02-17T07:05:11.635239Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-17T07:05:11.635239Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Desktop\ttrial\example_parlant\parlant-data'[0m
+[2m2026-02-17T07:05:11.638766Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-17T07:07:35.509151Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-17T07:07:35.510152Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Desktop\ttrial\example_parlant\parlant-data'[0m
+[2m2026-02-17T07:07:35.513150Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-17T07:07:35.523152Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-17T07:07:36.722424Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2026-02-17T07:07:36.723421Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2026-02-17T07:07:36.723421Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2026-02-17T07:07:36.724427Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2026-02-17T07:07:36.724427Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2026-02-17T07:07:37.058861Z[0m [[32m[1minfo     [0m] [1m[<main>] Server is ready to accept requests.[0m
+[2m2026-02-17T07:20:50.628364Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (2)[0m
+[2m2026-02-17T07:20:50.629254Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (1)[0m
+[2m2026-02-17T07:20:50.629254Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2026-02-17T07:34:25.952299Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-17T07:34:25.953302Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Desktop\ttrial\example_parlant\parlant-data'[0m
+[2m2026-02-17T07:34:25.956299Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-17T07:34:25.971344Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-17T07:34:35.378690Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2026-02-17T07:34:35.379693Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2026-02-17T07:34:35.379693Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2026-02-17T07:34:35.380692Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2026-02-17T07:34:35.380692Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2026-02-17T07:34:35.657559Z[0m [[32m[1minfo     [0m] [1m[<main>] Server is ready to accept requests.[0m
+[2m2026-02-17T07:52:25.737609Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (2)[0m
+[2m2026-02-17T07:52:25.739607Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (1)[0m
+[2m2026-02-17T07:52:25.739607Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2026-02-17T07:53:20.893637Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-17T07:53:20.894662Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Desktop\ttrial\example_parlant\parlant-data'[0m
+[2m2026-02-17T07:53:20.896619Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-17T07:53:20.907468Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-17T07:53:27.660032Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2026-02-17T07:53:27.661036Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2026-02-17T07:53:27.662035Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2026-02-17T07:53:27.662035Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2026-02-17T07:53:27.662035Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2026-02-17T07:53:27.940300Z[0m [[32m[1minfo     [0m] [1m[<main>] Server is ready to accept requests.[0m
+[2m2026-02-17T07:53:31.756090Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-17T07:53:31.757091Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Desktop\ttrial\example_parlant\parlant-data'[0m
+[2m2026-02-17T07:53:31.759127Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-17T07:53:31.770093Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m
+[2m2026-02-17T07:53:32.266133Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (1)[0m
+[2m2026-02-17T07:53:32.267138Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m
+[2m2026-02-17T07:57:31.455093Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.2.0[0m
+[2m2026-02-17T07:57:31.455093Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory 'C:\Users\chetn\OneDrive\Desktop\ttrial\example_parlant\parlant-data'[0m
+[2m2026-02-17T07:57:31.457573Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-17T07:57:31.470185Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized EmcieService[0m

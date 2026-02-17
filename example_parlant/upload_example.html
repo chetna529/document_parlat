@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Document Upload</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 10px 10px 0 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #666;
+        }
+        
+        .upload-section {
+            background: white;
+            padding: 30px;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-top: 2px;
+        }
+        
+        .upload-area {
+            border: 2px dashed #667eea;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            background: #f8f9ff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .upload-area:hover {
+            border-color: #764ba2;
+            background: #f0f2ff;
+        }
+        
+        .upload-area.dragover {
+            border-color: #764ba2;
+            background: #e8ebff;
+        }
+        
+        .upload-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        
+        input[type="file"] {
+            display: none;
+        }
+        
+        .form-group {
+            margin-top: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            width: 100%;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .status {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 6px;
+            display: none;
+        }
+        
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        .status.info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+        
+        .documents-list {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        
+        .document-item {
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            background: #f9f9f9;
+        }
+        
+        .document-item h3 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .document-item p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏥 Hospital Document Upload</h1>
+            <p>Upload PDF documents (SOPs, Treatment Guidelines, Discharge Policies) to the chatbot knowledge base</p>
+        </div>
+        
+        <div class="upload-section">
+            <form id="uploadForm">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📄</div>
+                    <p><strong>Click to select a PDF file</strong></p>
+                    <p>or drag and drop here</p>
+                    <input type="file" id="fileInput" accept=".pdf" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="documentName">Document Name:</label>
+                    <input type="text" id="documentName" placeholder="e.g., Discharge Policy, Treatment Guidelines" required>
+                </div>
+                
+                <button type="submit" class="btn" id="uploadBtn">
+                    📤 Upload Document
+                </button>
+            </form>
+            
+            <div id="status" class="status"></div>
+        </div>
+        
+        <div class="documents-list">
+            <h2>📚 Document Database</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="totalDocs">0</div>
+                    <div class="stat-label">Documents</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="totalChunks">0</div>
+                    <div class="stat-label">Chunks</div>
+                </div>
+            </div>
+            <div id="documentsList" style="margin-top: 30px;"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:8000';
+        
+        // Elements
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const uploadForm = document.getElementById('uploadForm');
+        const uploadBtn = document.getElementById('uploadBtn');
+        const status = document.getElementById('status');
+        const documentName = document.getElementById('documentName');
+        
+        // Upload area click
+        uploadArea.addEventListener('click', () => {
+            fileInput.click();
+        });
+        
+        // File selection
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                uploadArea.querySelector('p').innerHTML = `<strong>Selected: ${file.name}</strong>`;
+                // Auto-fill document name from filename
+                if (!documentName.value) {
+                    documentName.value = file.name.replace('.pdf', '').replace(/_/g, ' ');
+                }
+            }
+        });
+        
+        // Drag and drop
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+        
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+        
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            
+            const file = e.dataTransfer.files[0];
+            if (file && file.type === 'application/pdf') {
+                fileInput.files = e.dataTransfer.files;
+                uploadArea.querySelector('p').innerHTML = `<strong>Selected: ${file.name}</strong>`;
+                if (!documentName.value) {
+                    documentName.value = file.name.replace('.pdf', '').replace(/_/g, ' ');
+                }
+            } else {
+                showStatus('Please select a PDF file', 'error');
+            }
+        });
+        
+        // Form submission
+        uploadForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const file = fileInput.files[0];
+            if (!file) {
+                showStatus('Please select a file', 'error');
+                return;
+            }
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            formData.append('document_name', documentName.value);
+            
+            uploadBtn.disabled = true;
+            uploadBtn.textContent = '⏳ Uploading...';
+            showStatus('Processing document...', 'info');
+            
+            try {
+                const response = await fetch(`${API_URL}/upload-document`, {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus(
+                        `✅ ${data.message} (${data.chunks_added} chunks created)`,
+                        'success'
+                    );
+                    uploadForm.reset();
+                    uploadArea.querySelector('p').innerHTML = '<strong>Click to select a PDF file</strong><br>or drag and drop here';
+                    loadDocuments();
+                } else {
+                    showStatus(`❌ Error: ${data.detail}`, 'error');
+                }
+            } catch (error) {
+                showStatus(`❌ Error: ${error.message}. Is the API running?`, 'error');
+            } finally {
+                uploadBtn.disabled = false;
+                uploadBtn.textContent = '📤 Upload Document';
+            }
+        });
+        
+        // Show status message
+        function showStatus(message, type) {
+            status.textContent = message;
+            status.className = `status ${type}`;
+            status.style.display = 'block';
+            
+            if (type === 'success') {
+                setTimeout(() => {
+                    status.style.display = 'none';
+                }, 5000);
+            }
+        }
+        
+        // Load documents list
+        async function loadDocuments() {
+            try {
+                const response = await fetch(`${API_URL}/list-documents`);
+                const data = await response.json();
+                
+                const statResponse = await fetch(`${API_URL}/document-stats`);
+                const stats = await statResponse.json();
+                
+                // Update stats
+                document.getElementById('totalDocs').textContent = stats.stats.total_documents;
+                document.getElementById('totalChunks').textContent = stats.stats.total_chunks;
+                
+                // Update documents list
+                const documentsList = document.getElementById('documentsList');
+                
+                if (data.documents && data.documents.length > 0) {
+                    documentsList.innerHTML = data.documents.map(doc => `
+                        <div class="document-item">
+                            <h3>📄 ${doc.document_name}</h3>
+                            <p>${doc.chunk_count} chunks • ${doc.sample_text}</p>
+                        </div>
+                    `).join('');
+                } else {
+                    documentsList.innerHTML = '<p style="color: #666; text-align: center;">No documents uploaded yet</p>';
+                }
+            } catch (error) {
+                console.error('Error loading documents:', error);
+            }
+        }
+        
+        // Load documents on page load
+        loadDocuments();
+        
+        // Refresh every 30 seconds
+        setInterval(loadDocuments, 30000);
+    </script>
+</body>
+</html>

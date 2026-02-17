@@ -1,0 +1,16 @@
+# Core framework
+parlant
+
+# Environment variables
+python-dotenv
+
+# RAG Dependencies
+pypdf
+sentence-transformers
+faiss-cpu
+numpy==1.26.4
+
+# REST API (for document upload)
+fastapi
+uvicorn[standard]
+python-multipart

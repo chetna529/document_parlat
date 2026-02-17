@@ -1,0 +1,841 @@
+{
+  "guideline_evaluations_3.2.0": [
+    {
+      "id": "31fa22d95478c39c30c33e5a04764cbd",
+      "creation_utc": "2026-02-10T11:41:11.025015+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "a9fa70b5a62625c61eeb6a98cbb48ab9",
+      "creation_utc": "2026-02-10T11:47:17.920400+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer called the office immediately",
+          "agent_action": "The agent told the customer to call the office immediately"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "f19831c8903a729f06ffbb944f9ba1a3",
+      "creation_utc": "2026-02-10T12:01:23.147152+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": true,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "db99a0d561bc2b9977506932dfa53f54",
+      "creation_utc": "2026-02-10T12:01:23.636849+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "87e077f7ef5db83f640b2d89e851af28",
+      "creation_utc": "2026-02-10T12:01:23.636849+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "a420300fb2d6a96843b2db4c1cf1b041",
+      "creation_utc": "2026-02-10T12:01:25.199964+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "c2560106cdcad8351723fbc7d1a56044",
+      "creation_utc": "2026-02-10T12:01:25.200966+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "4a93663bdc473f1907bdd0f3bdb35e2e",
+      "creation_utc": "2026-02-10T12:01:25.200966+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "b078e4fd0ca96082a577356e91fd7800",
+      "creation_utc": "2026-02-17T07:34:35.260444+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "33b84ad2b5441585d0e3059acb62a7ae",
+      "creation_utc": "2026-02-17T07:53:27.100366+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "2eb64459d2e7611e449b27d412a40822",
+      "creation_utc": "2026-02-17T07:53:27.589515+00:00",
+      "version": "3.2.0",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    }
+  ],
+  "journey_evaluations_3.2.0": [
+    {
+      "id": "5263b853609e6009a2bf91364bc018e0",
+      "creation_utc": "2026-02-10T11:41:15.038129+00:00",
+      "version": "3.2.0",
+      "node_properties": {
+        "BXbFrGSipr": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent hasn't asked the customer for the reason for the visit and the customer hasn't provided the reason for the visit",
+                "path": [
+                  "2"
+                ]
+              },
+              {
+                "condition": "The agent asked the customer for the reason for the visit and the customer provides the reason for the visit",
+                "path": [
+                  "2",
+                  "None"
+                ]
+              }
+            ]
+          }
+        },
+        "7pRWNbPtVv": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer provides the reason for the visit",
+            "agent_action": "The agent asks the customer for the reason for the visit"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The customer provides the reason for the visit",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "edge_properties": {}
+    },
+    {
+      "id": "e5859cb8b0b02349b9df1dd506dc1208",
+      "creation_utc": "2026-02-10T11:47:53.719124+00:00",
+      "version": "3.2.0",
+      "node_properties": {
+        "BXbFrGSipr": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent hasn't asked the customer for the reason for their visit and the customer hasn't provided the reason for their visit",
+                "path": [
+                  "2"
+                ]
+              },
+              {
+                "condition": "The agent asked the customer for the reason for their visit or the customer provided the reason for their visit and the tool get_upcoming_slots hasn't been used yet",
+                "path": [
+                  "2",
+                  "3"
+                ]
+              }
+            ]
+          }
+        },
+        "7pRWNbPtVv": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer provides the reason for their visit",
+            "agent_action": "The agent asks the customer for the reason for their visit"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The tool get_upcoming_slots hasn't been used yet",
+                "path": [
+                  "3"
+                ]
+              }
+            ]
+          }
+        },
+        "9xb96dvSE9": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": true,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent hasn't listed available times and asked the customer which one works for them yet",
+                "path": [
+                  "4"
+                ]
+              },
+              {
+                "condition": "The agent listed available times and asked the customer which one works for them, but none of those times work for the patient and the tool get_later_slots hasn't been used yet",
+                "path": [
+                  "4",
+                  "6"
+                ]
+              },
+              {
+                "condition": "The agent listed available times and asked the customer which one works for them, and the patient picks a time but hasn't confirmed the details yet",
+                "path": [
+                  "4",
+                  "5"
+                ]
+              }
+            ]
+          }
+        },
+        "FzLkqi59ge": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer indicates which available time works for them",
+            "agent_action": "The agent lists available times and asks the customer which one works for them"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "None of those times work for the patient and the tool get_later_slots hasn't been used yet",
+                "path": [
+                  "6"
+                ]
+              },
+              {
+                "condition": "The patient picks a time and hasn't confirmed the details yet",
+                "path": [
+                  "5"
+                ]
+              }
+            ]
+          }
+        },
+        "ZLTJQOYmqM": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The patient confirms the details",
+            "agent_action": "The agent confirms the details with the patient before scheduling"
+          },
+          "agent_intention_condition": null,
+          "internal_action": "Confirm the selected appointment time and reason for the visit with the patient before scheduling.",
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The patient confirms the details and the appointment hasn't been scheduled yet",
+                "path": [
+                  "7"
+                ]
+              }
+            ]
+          }
+        },
+        "eEq3OK7gXX": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": true,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent hasn't listed later times and asked the customer if any of them work",
+                "path": [
+                  "8"
+                ]
+              },
+              {
+                "condition": "The agent listed later times and asked the customer if any of them work, and none of those times work for the patient either and the agent hasn't asked the patient to call the office to schedule an appointment",
+                "path": [
+                  "8",
+                  "10"
+                ]
+              },
+              {
+                "condition": "The agent listed later times and asked the customer if any of them work, and the agent asked the patient to call the office to schedule an appointment and none of those times work for the patient either and the patient calls the office to schedule an appointment",
+                "path": [
+                  "8",
+                  "10",
+                  "None"
+                ]
+              },
+              {
+                "condition": "The agent listed later times and asked the customer if any of them work, and the patient picks a time and the agent hasn't asked the patient to confirm the details before scheduling",
+                "path": [
+                  "8",
+                  "5"
+                ]
+              },
+              {
+                "condition": "The agent listed later times and asked the customer if any of them work, and the agent asked the patient to confirm the details before scheduling and the patient picks a time and the patient confirms the details and the appointment hasn't been scheduled yet",
+                "path": [
+                  "8",
+                  "5",
+                  "7"
+                ]
+              }
+            ]
+          }
+        },
+        "iwETgqk31h": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": true,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The appointment has been scheduled using the tool and the agent hasn't confirmed the appointment has been scheduled",
+                "path": [
+                  "9"
+                ]
+              }
+            ]
+          }
+        },
+        "Zc1EvsAKhg": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer responds indicating if any of the later times work for them",
+            "agent_action": "The agent lists later times and asks the customer if any of them work"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "None of those times work for the patient either and the agent hasn't asked the patient to call the office to schedule an appointment",
+                "path": [
+                  "10"
+                ]
+              },
+              {
+                "condition": "The agent asked the patient to call the office to schedule an appointment and none of those times work for the patient either and the patient calls the office to schedule an appointment",
+                "path": [
+                  "10",
+                  "None"
+                ]
+              },
+              {
+                "condition": "The patient picks a time and the agent hasn't asked the patient to confirm the details before scheduling",
+                "path": [
+                  "5"
+                ]
+              },
+              {
+                "condition": "The agent asked the patient to confirm the details before scheduling and the patient picks a time and the patient confirms the details and the appointment hasn't been scheduled yet",
+                "path": [
+                  "5",
+                  "7"
+                ]
+              }
+            ]
+          }
+        },
+        "YxbJxSPkjC": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent confirmed that the appointment has been scheduled",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        },
+        "aKEXQVfGWu": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The patient calls the office to schedule an appointment",
+            "agent_action": "The agent asks the patient to call the office to schedule an appointment"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The patient calls the office to schedule an appointment",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        },
+        "end": {}
+      },
+      "edge_properties": {}
+    },
+    {
+      "id": "a1187a0d784636ad98579c53f5f1030e",
+      "creation_utc": "2026-02-10T12:01:45.410974+00:00",
+      "version": "3.2.0",
+      "node_properties": {
+        "rUfRdKey7D": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The tool get_lab_results hasn't been used yet",
+                "path": [
+                  "2"
+                ]
+              }
+            ]
+          }
+        },
+        "vL0EqdPobz": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": true,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The lab results are good and the agent hasn't explained that the lab results are normal",
+                "path": [
+                  "4"
+                ]
+              },
+              {
+                "condition": "The lab results are not good and the agent hasn't advised the patient to call the office for clarification",
+                "path": [
+                  "5"
+                ]
+              },
+              {
+                "condition": "The lab results are not good and the agent advised the patient to call the office for clarification and the patient called the office for clarification",
+                "path": [
+                  "5",
+                  "None"
+                ]
+              },
+              {
+                "condition": "The lab results could not be found and the agent hasn't informed that results are not available yet",
+                "path": [
+                  "3"
+                ]
+              }
+            ]
+          }
+        },
+        "eDUlJHQd9q": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent informed the customer that results are not available yet and to try again later.",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        },
+        "nr1BE3QmrG": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent explained that the lab results are normal",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        },
+        "1shbycDG3K": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The patient calls the office for clarification",
+            "agent_action": "The agent advises the patient to call the office for clarification"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The patient called the office for clarification",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "edge_properties": {}
+    },
+    {
+      "id": "fca54b3ccecc3a894939b7f5ba927bad",
+      "creation_utc": "2026-02-10T12:02:11.168960+00:00",
+      "version": "3.2.0",
+      "node_properties": {
+        "BXbFrGSipr": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The customer hasn't explained the reason for their visit and the agent hasn't asked questions to determine the reason for the visit",
+                "path": [
+                  "2"
+                ]
+              },
+              {
+                "condition": "The customer explained the reason for their visit or the agent asked questions to determine the reason for the visit and the tool get_upcoming_slots hasn't been used yet",
+                "path": [
+                  "2",
+                  "3"
+                ]
+              }
+            ]
+          }
+        },
+        "7pRWNbPtVv": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer explains the reason for their visit",
+            "agent_action": "The agent asks questions to determine the reason for the visit"
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The tool get_upcoming_slots hasn't been used yet",
+                "path": [
+                  "3"
+                ]
+              }
+            ]
+          }
+        },
+        "9xb96dvSE9": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": true,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent hasn't listed available times and asked the customer which one works or the customer hasn't indicated which available time works for them",
+                "path": [
+                  "4"
+                ]
+              },
+              {
+                "condition": "The agent listed available times and asked which one works and the customer indicated which available time works for them and the patient picks a time and the agent hasn't asked the customer to confirm the details before scheduling and the customer hasn't confirmed that the details are correct",
+                "path": [
+                  "4",
+                  "5"
+                ]
+              },
+              {
+                "condition": "The agent listed available times and asked which one works and the customer indicated which available time works for them and the agent asked the customer to confirm the details before scheduling and the patient picks a time and the patient confirms the details and the appointment hasn't been scheduled yet",
+                "path": [
+                  "4",
+                  "5",
+                  "6"
+                ]
+              }
+            ]
+          }
+        },
+        "IJsGn64jdV": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer indicates which available time works for them",
+            "agent_action": "The agent lists available times and asks the customer which one works"
+          },
+          "agent_intention_condition": null,
+          "internal_action": "List the available appointment times retrieved from the tool and ask the patient which one works for them.",
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The patient picks a time and the agent hasn't asked the customer to confirm the details before scheduling and the customer hasn't confirmed that the details are correct",
+                "path": [
+                  "5"
+                ]
+              },
+              {
+                "condition": "The agent asked the customer to confirm the details before scheduling and the patient picks a time and the patient confirms the details and the appointment hasn't been scheduled yet",
+                "path": [
+                  "5",
+                  "6"
+                ]
+              }
+            ]
+          }
+        },
+        "hPA7zlR4g2": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": true,
+            "customer_action": "The customer confirms that the details are correct",
+            "agent_action": "The agent asks the customer to confirm the details before scheduling"
+          },
+          "agent_intention_condition": null,
+          "internal_action": "Confirm with the patient the details of the chosen appointment time before scheduling it.",
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The patient confirms the details and the appointment hasn't been scheduled yet",
+                "path": [
+                  "6"
+                ]
+              }
+            ]
+          }
+        },
+        "iwETgqk31h": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": true,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent hasn't confirmed that the appointment has been scheduled",
+                "path": [
+                  "7"
+                ]
+              }
+            ]
+          }
+        },
+        "YxbJxSPkjC": {
+          "continuous": null,
+          "customer_dependent_action_data": {
+            "is_customer_dependent": false,
+            "customer_action": "",
+            "agent_action": ""
+          },
+          "agent_intention_condition": null,
+          "internal_action": null,
+          "tool_running_only": false,
+          "journey_node": {
+            "reachable_follow_ups": [
+              {
+                "condition": "The agent confirmed that the appointment has been scheduled",
+                "path": [
+                  "None"
+                ]
+              }
+            ]
+          }
+        },
+        "end": {}
+      },
+      "edge_properties": {}
+    }
+  ]
+}
